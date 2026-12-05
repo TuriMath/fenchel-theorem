@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+9635d995cc1e7256e8d2a5906d1d0e39cd425038469044726efc42802e7c823e  Theorems/FenchelTheorem/A.lean
+40ddd1b7fcb8ba39dd3a01f2657c173c3586a0d675833e5cefaa27782ea48ffb  Theorems/FenchelTheorem/B.lean
+3e55df30a4e5dca7f561451f9c87d8b27fc85bc9236d68d9c30d392adc06bb73  Theorems/FenchelTheorem/Equiv.lean
