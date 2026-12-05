@@ -1,0 +1,14 @@
+{
+  "slug": "FenchelTheorem",
+  "issue": "TuriMath/fenchel-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia 'Fenchel's theorem'; W. Fenchel, Math. Ann. 101 (1929) 238-252; do Carmo, Differential Geometry of Curves and Surfaces, 5-7",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 2},
+  "mathlib_lemmas": ["InnerProductGeometry.angle_le_angle_add_angle", "image_le_of_liminf_slope_right_le_deriv_boundary", "Real.sin_gt_sub_cube", "intervalIntegral.integral_eq_sub_of_hasDerivAt", "intermediate_value_Icc", "geometric_hahn_banach_open_point", "Convex.closure_interior_eq_closure_of_nonempty_interior", "Convex.openSegment_interior_closure_subset_interior", "Complex.exp_eq_exp_iff_exists_int", "crossProduct_ne_zero_iff_linearIndependent", "LinearMap.isClosedEmbedding_of_injective", "monotoneOn_of_deriv_nonneg", "exists_hasDerivAt_eq_slope"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "About 2600 lines over 10 helper files. Inequality (Ineq): unit tangent T on S^2 with integral of |gamma'| T = 0; angle <= arc length via a fencing theorem and the angle triangle inequality; halving-point hemisphere argument. Equality => planar (Planarity): equality forces T into a closed hemisphere (antipodal case handled by a second base point), so <gamma, e> is monotone and periodic, hence constant. Plane curves are done in complex coordinates (Reduction transfers between a plane of R^3 and C). Total 2pi => convex (TurnOne, TotalConvex): turning number is +-1 and the tangent angle is monotone; the curve lies on one side of each tangent line, is simple, and is the frontier of the intersection of the inner tangent half-planes (frontier points reached by a first-contact argument, interior point = arc-length centroid). Convex => 2pi (ConvexTotal): Hahn-Banach support lines give a monotone tangent angle; polar angle about an interior point plus injectivity gives turning number +-1. First attempt (prove turn 1) only landed the inequality; the equality case was the bulk of the work."
+}
