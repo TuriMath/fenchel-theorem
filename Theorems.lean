@@ -2,3 +2,4 @@
 import Theorems.FenchelTheorem.A
 import Theorems.FenchelTheorem.B
 import Theorems.FenchelTheorem.Equiv
+import Theorems.FenchelTheorem.Ineq
