@@ -12,7 +12,7 @@ A smooth closed regular curve γ in ℝ³ (C^∞, periodic with period L > 0, γ
 
 ## Proof
 
-About 2600 lines over ten helper files. For the inequality, the unit tangent T lies on S² with ∫ |γ′| T = 0; angle is bounded by arc length via a fencing theorem and the angle triangle inequality, and a halving-point hemisphere argument gives total curvature ≥ 2π. Equality forces T into a closed hemisphere, so the height ⟨γ, e⟩ is monotone and periodic, hence constant: the curve is planar. In the plane (done in complex coordinates), total curvature 2π gives turning number ±1 and a monotone tangent angle, so the curve is simple and is the frontier of the intersection of its inner tangent half-planes. Conversely, for a convex plane curve, Hahn–Banach support lines give a monotone tangent angle, and the polar angle about an interior point gives turning number ±1.
+About 2600 lines, including nine helper files. For the inequality, the unit tangent T lies on S² with ∫ |γ′| T = 0; angle is bounded by arc length via a fencing theorem and the angle triangle inequality, and a halving-point hemisphere argument gives total curvature ≥ 2π. Equality forces T into a closed hemisphere, so the height ⟨γ, e⟩ is monotone and periodic, hence constant: the curve is planar. In the plane (done in complex coordinates), total curvature 2π gives turning number ±1 and a monotone tangent angle, so the curve is simple and is the frontier of the intersection of its inner tangent half-planes. Conversely, for a convex plane curve, Hahn–Banach support lines give a monotone tangent angle, and the polar angle about an interior point gives turning number ±1.
 
 ## Check it yourself
 
